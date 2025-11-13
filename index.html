@@ -1,41 +1,208 @@
 <!DOCTYPE html>
 <html lang="cs">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UX / UI designer – šablona (bez obrázků)</title>
     <link rel="stylesheet" href="style.css" />
-    <title>Vizitka</title>
   </head>
   <body>
-    <img id="background" src="img/vizitka.avif" alt="Pozadí" />
-    <main id="main-wrapper">
-      <section id="card" class="gradient-border">
-        <div class="card-content">
-          <div class="left-side">
-            <h1 class="name">Marie Surovčáková</h1>
-            <p class="role">UI/UX design student</p>
-            <div class="info">
-              <p>
-                <img src="img/adress.png" alt="Adresa" class="icon" />
-                U Lípy 123, 111 11 Kocourkov
-              </p>
-              <p>
-                <img src="img/mail.png" alt="E-mail" class="icon" />
-                mariesurovcakova@neco.com
-              </p>
-              <p>
-                <img src="img/call.png" alt="Telefon" class="icon" />
-                +420 777 777 777
-              </p>
-            </div>
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header__in">
+        <a class="brand" href="#top" aria-label="Domů">th</a>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li><a href="#o-mne">O mně</a></li>
+            <li><a href="#projekty">Projekty</a></li>
+            <li><a href="#kontakt" class="btn btn--lime">Kontaktovat</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main id="top">
+      <section class="hero">
+        <div class="hero__video">
+          <iframe
+            src="https://www.youtube.com/embed/_o8U5p7k7kA?autoplay=1&mute=1&loop=1&playlist=_o8U5p7k7kA&controls=0&showinfo=0&modestbranding=1&start=0&end=7"
+            title="Hero background video"
+            frameborder="0"
+            allow="autoplay; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+          <div class="avatar-block"></div>
+          <h1>
+            Funkční design<br />
+            Moderní webové stránky na míru.
+          </h1>
+          <p class="role"><span class="dash"></span> UX/UI designérka</p>
+          <a class="scroll" href="#intro">Sjeďte dolů <span>▾</span></a>
+        </div>
+      </section>
+
+      <!-- INTRO 2 COL -->
+      <section id="intro" class="section section--white">
+        <div class="container intro">
+          <div class="intro__col">
+            <h2>Praxe</h2>
+            <p>
+              Pracuji jako software testerka s přesahem do UI/UX. Spojuji
+              logiku, detail a cit pro uživatelský zážitek.
+            </p>
           </div>
-          <div class="divider"></div>
-          <div class="right-side">
-            <img src="img/avatar.avif" alt="Profilová fotka" class="avatar" />
+          <div class="intro__col">
+            <h2>Promyšlený proces</h2>
+            <p>
+              Postupuji systematicky – od pochopení uživatele, přes návrh a
+              testování, až po ladění detailů, které zlepšují celkový dojem i
+              funkčnost.
+            </p>
           </div>
         </div>
-        <img src="img/ms.png" alt="Iniciály" class="initials" />
+
+        <!-- TIMELINE (kruhy bez ikon) -->
+        <div class="container flow">
+          <div class="flow__step">
+            <span class="dot"></span>
+            <span class="flow__label">analýza</span>
+          </div>
+          <span class="arrow">→</span>
+          <div class="flow__step">
+            <span class="dot"></span>
+            <span class="flow__label">wireframy</span>
+          </div>
+          <span class="arrow">→</span>
+          <div class="flow__step">
+            <span class="dot"></span>
+            <span class="flow__label">design</span>
+          </div>
+          <span class="arrow">→</span>
+          <div class="flow__step">
+            <span class="dot"></span>
+            <span class="flow__label">testování</span>
+          </div>
+          <span class="arrow">→</span>
+          <div class="flow__step">
+            <span class="dot dot--ok"></span>
+            <span class="flow__label">optimalizace</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJEKTY (barevné bloky) -->
+      <section id="projekty" class="section">
+        <div class="container">
+          <h2 class="center gray">Vybrané projekty</h2>
+          <div class="grid projects">
+            <article class="project">
+              <div class="block block--a"></div>
+              <h3>Projekt 1</h3>
+            </article>
+            <article class="project">
+              <div class="block block--b"></div>
+              <h3>Projekt 2</h3>
+            </article>
+            <article class="project">
+              <div class="block block--c"></div>
+              <h3>Projekt 3</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- MŮJ PŘÍBĚH -->
+      <section id="o-mne" class="section section--white">
+        <div class="container story">
+          <h2 class="story__title">Můj příběh</h2>
+          <div class="story__text">
+            <p>
+              K testování mě přivedla touha rozumět tomu, jak systémy fungují.
+              Časem jsem si uvědomila, že mě zajímá i to, jak působí na
+              uživatele.
+            </p>
+            <p>
+              UI/UX design pro mě znamená spojení analytiky, estetiky a empatie.
+              Baví mě hledat rovnováhu mezi funkčností a vizuálním dojmem.
+            </p>
+            <p>
+              Chci navrhovat řešení, která jsou intuitivní, přehledná a
+              přinášejí lidem klid místo zmatku. Věřím, že dobrý design začíná
+              pochopením uživatele.
+            </p>
+          </div>
+        </div>
+
+        <!-- NÁSTROJE (barevné bloky) -->
+        <div class="container tools">
+          <div class="tools__media block block--tools"></div>
+          <div class="tools__text">
+            <h3>Klíčové nástroje</h3>
+            <p>
+              Kombinuji nástroje pro testování i design. Pomáhají mi tvořit
+              přehledné, funkční a ověřené uživatelské rozhraní.
+            </p>
+            <ul class="tools__row">
+              <li class="pill pill--ps">Ps</li>
+              <li class="pill pill--fg">Fg</li>
+              <li class="pill pill--iv">Iv</li>
+              <li class="pill pill--dv">Gd</li>
+              <li class="pill">10+</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- KONTAKT -->
+      <section id="kontakt" class="section contact">
+        <div class="container contact__in">
+          <div class="contact__text">
+            <h2>Kontaktujte mě</h2>
+            <p>
+              <strong>Bc. Jméno Příjmení</strong><br />IČ: 12345678, zapsán v
+              živnostenském rejstříku
+            </p>
+            <p>Impact Hub – Sokolská tř. 1263/24, 702 00 Ostrava</p>
+
+            <p class="contact__mail">
+              <span class="ic">✉</span
+              ><a href="mailto:mail@domena.cz">mail@domena.cz</a>
+            </p>
+            <p class="contact__tel">
+              <span class="ic">✆</span
+              ><a href="tel:+420720000000">720 000 000</a>
+            </p>
+
+            <ul class="social">
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Medium</a></li>
+              <li><a href="#">Behance</a></li>
+              <li><a href="#">LinkedIn</a></li>
+            </ul>
+          </div>
+
+          <div class="contact__side">
+            <div class="avatar-block avatar-block--lg"></div>
+            <span class="badge badge--ok">Jsem k dispozici</span>
+          </div>
+        </div>
       </section>
     </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer__in">
+        <span class="brand brand--muted">marie<span>surovcakova</span></span>
+        <span id="year"></span>
+      </div>
+      <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+      </script>
+    </footer>
   </body>
 </html>
